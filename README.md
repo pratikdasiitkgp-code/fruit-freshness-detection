@@ -155,3 +155,9 @@ IIT Kharagpur
 ## 📄 License
 
 This project is licensed under the MIT License.
+
+## 🚀 Live Demo
+
+Try the deployed application here:
+
+**[Launch Fruit Freshness Detection App](https://fruit-freshness-detection-pratik.streamlit.app/)**
